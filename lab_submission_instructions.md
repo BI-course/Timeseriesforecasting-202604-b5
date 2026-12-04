@@ -22,10 +22,7 @@
 |:---------------------------------------------------------------------------------------------------|:------------|
 | Student ID: 166568                                                                                     |             |
 | Name: Filana Choi Achieng'                                                                                           |             |
-| What part of the lab did you personally contribute to : I tested the closing price and the log return for stationarity using the ADF and KPSS tests. I also ran the spurious regression demonstration, where regressing one price level on another gave a high R squared that collapsed to almost nothing once both were converted to changes.  and what did you learn from it? The price was non-stationary on both tests, while the log return was
-stationary on both. I learned that a strong correlation between two price levels is usually an artefact of both trending, and
-that this is why every model we built afterwards works on returns rather than
-prices. |             |
+| What part of the lab did you personally contribute to : I tested the closing price and the log return for stationarity using the ADF and KPSS tests. I also ran the spurious regression demonstration, where regressing one price level on another gave a high R squared that collapsed to almost nothing once both were converted to changes.  and what did you learn from it? The price was non-stationary on both tests, while the log return was stationary on both. I learned that a strong correlation between two price levels is usually an artefact of both trending, and that this is why every model we built afterwards works on returns rather than prices. |             |
 
 **Member 3**
 
