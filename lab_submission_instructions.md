@@ -179,7 +179,7 @@ For all three tiers, submit the link to a short video (not more than 4 minutes) 
 
 | **Key**                | **Value** |
 |:-----------------------|:----------|
-| **Link to the video:** |           |
+| **Link to the video:** |https://drive.google.com/drive/folders/1qtW7J8Lcvt5n-SJjD_ljLJjE1GrgYIj2?usp=sharing           |
 
 ---
 
