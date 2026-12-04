@@ -55,6 +55,7 @@ README and the final written verdict. I learned that uncertainty has to be
 validated like anything else: our range claimed to cover 80 percent of outcomes
 but captured only 57.2 percent at 63 days, because it widened by a factor of 5.5
 where a random walk implies about 7.9.|
+|
 
 ## Scenario
 
