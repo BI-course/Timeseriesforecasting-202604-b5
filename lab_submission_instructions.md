@@ -20,8 +20,8 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:* 166568 *                                                                                    |             |
-| **Name:* Filana Choi Achieng' *                                                                                          |             |
+| Student ID: 166568                                                                                     |             |
+| Name: Filana Choi Achieng'                                                                                           |             |
 | **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
 
 **Member 3**
