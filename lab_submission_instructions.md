@@ -43,9 +43,16 @@ percent of days, so it was reporting the base rate of up-days rather than skill.
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID: 148532**                                                                                    |             |
+| **Name:Christian Wamae**                                                                                          |             |
+| **I built the classical forecasts and compared each one against the naive forecast
+using the Diebold-Mariano test: drift, a 20-day moving average, simple exponential
+smoothing, ARIMA, ARMA and ARMAX. None beat naive at the 5 percent level, and the
+only significant result was the 20-day moving average, which was significantly
+worse with an out-of-sample R squared of -5.32. The finding I found most
+instructive was that automatic order selection chose ARIMA(0,1,0), which is the
+random walk itself, so the criterion effectively chose "tomorrow equals today"
+when given a free choice.**  |             |
 
 **Member 5**
 
