@@ -1,17 +1,32 @@
 # The data folder
 
-| File | What it is |
-|:-----|:-----------|
-| `target_NVDA.csv` | Daily Open, High, Low, Close and Volume of the stock we forecast. Prices are adjusted for splits and dividends. |
+| `target_JPM.csv` | Daily Open, High, Low, Close and Volume of JPMorgan Chase (JPM), the stock this team forecasts. Prices are adjusted for splits and dividends. |
 | `predictors.csv` | The daily closing level of the seven predictor markets: S&P 500 (`SP500`), a technology sector fund (`TECH`), the VIX (`VIX`), the 10-year US Treasury yield (`US10Y`), the US dollar index (`USD`), Brent crude oil (`BRENT`) and gold (`GOLD`). |
-| `forecast_basic.csv`, `forecast_backtest.csv` | Created when you run Notebook 7. These are the files you import into Power BI. |
+| `forecast_basic.csv` | The 63-business-day forecast produced by Notebook 7, with the columns `date`, `forecast`, `lower` and `upper`. This is the file imported into Power BI. |
+| `forecast_backtest.csv` | The out-of-sample one-day-ahead walk-forward record, with the actual close, the naive forecast, the model forecast and the 10%-90% range. |
+| `target_NVDA.csv`, `target_GOOGL.csv` | The original sample files supplied with the lab. They are not used in this submission. |
 | `Download Data - STOCK_KE_XNAI_SCOM.csv` | A small example of a price file downloaded by hand (Safaricom, from MarketWatch). It shows what such a file looks like before it is cleaned. |
 
 ## Where the data comes from
 
-The market data was downloaded from Yahoo Finance with the `yfinance` Python package on **17 October 2026**, for the period **2 January 2015 to 30 September 2026**, using `python download_data.py`. The same script made the files in this folder.
+The market data was downloaded from Yahoo Finance with the `yfinance` Python package
+on **27 November 2026**, for the period **2 January 2015 to 9 November 2026**, using
+`python download_data.py --target JPM`. This gives 2,981 trading days. The snapshot is
+committed to the repository so that every member of the team works from identical data.
 
-The data is provided for teaching and for your own learning only. It remains subject to the terms of the data provider. Do not redistribute it, and do not use it for trading decisions.
+The data is provided for teaching and for your own learning only. It remains subject to
+the terms of the data provider. Do not redistribute it, and do not use it for trading
+decisions.
+
+## Why JPM
+
+We chose JPMorgan Chase because it has been listed and liquid across the whole
+2015-2026 window, giving a complete history of 2,981 trading days with no duplicate
+dates, no missing values, no non-positive prices and no zero-volume days. As a bank it
+is exposed to several of the seven predictor markets in the feature set, in particular
+the 10-year Treasury yield, the S&P 500 and the VIX, which makes a multi-predictor model
+worth testing rather than arbitrary. We deliberately did not use NVDA, the stock supplied
+with the lab.
 
 ## Why a fixed snapshot?
 
