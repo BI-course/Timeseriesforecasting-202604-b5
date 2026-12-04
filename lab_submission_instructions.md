@@ -31,9 +31,9 @@
 | **Student ID: 168262**                                                                                    |             |
 | **Name: Taenecia Shisya Aloyo**                                                                                          |             |
 | What part of the lab did you personally contribute to: I built the multivariate model on 47 lagged predictors and evaluated it with
-walk-forward validation across 29 folds, checking every feature for look-ahead
+walk-forward validation across 29 folds checking every feature for look-ahead
 and fitting the scalers on the training block only. Ridge gave an RMSE of $2.9594
-against the naive forecast's $2.9620, an out-of-sample R squared of 0.0007 and a
+against the naive forecast's $2.9620 an out-of-sample R squared of 0.0007 and a
 Diebold-Mariano p-value of 0.73. I also ran the feature ablation, the quantile
 intervals and the cost back-test. I learned to distrust directional accuracy as a
 headline: our 53.6 percent looked positive until we saw the model was long on 99
