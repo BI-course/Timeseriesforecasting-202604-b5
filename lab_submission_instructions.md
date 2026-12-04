@@ -44,9 +44,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID: 147890                                                                                    |             |
-| **Name: Rachael Sarah Kemunto                                                                                         |             |
-| **I produced the multi-horizon results at 1, 5, 21 and 63 days using the direct
+| Student ID: 147890                                                                                    |             |
+| Name: Rachael Sarah Kemunto                                                                                         |             |
+|I produced the multi-horizon results at 1, 5, 21 and 63 days using the direct
 method with a gap to prevent overlapping-label leakage, and generated the 63-day
 forecast path with its 10 to 90 percent range, exporting forecast_basic.csv and
 forecast_backtest.csv. I built the Power BI line chart showing the last twelve
@@ -54,7 +54,7 @@ months of actual closes alongside the forecast and the range, and wrote the data
 README and the final written verdict. I learned that uncertainty has to be
 validated like anything else: our range claimed to cover 80 percent of outcomes
 but captured only 57.2 percent at 63 days, because it widened by a factor of 5.5
-where a random walk implies about 7.9.,** <br>**and what did you learn from it?** |             |
+where a random walk implies about 7.9.|
 
 ## Scenario
 
