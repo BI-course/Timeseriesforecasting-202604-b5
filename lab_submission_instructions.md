@@ -12,9 +12,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| Student ID: 165827                                                                                 |             |
+| Name: Leo Gem                                                                                      |             |
+| What part of the lab did you personally contribute to: I chose JPMorgan Chase (JPM), not NVDA, and set TARGET_TICKER in tslab/config.py. I downloaded the snapshot with python download_data.py --target JPM on 27 November 2026, which gave 2,981 trading days from 2 January 2015 to 9 November 2026. In 1_market_data_and_candlesticks.ipynb I ran the data quality report and the candlestick chart, and checked that the predictors line up with JPM's trading days. The report had no duplicate dates, no missing values, no non-positive prices, no zero-volume days and a longest gap of 4 days. I learned to check completeness, stale prices and history length before any model, because a broken series spoils everything after it. The download date matters because adjusted prices get rewritten when a dividend is paid, so the same stock downloaded on another day can give different numbers. I also learned why we turn price levels into returns before forecasting: prices trend together, so a model can look strong while it is only following that trend. Link to my branch: https://github.com/BI-course/Timeseriesforecasting-202604-b5/tree/feature/time-series/stock-data |             |
 
 **Member 2**
 
